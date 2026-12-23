@@ -1,0 +1,4 @@
+qq_cred.json
+*.part
+qq_login_qr*.png
+.DS_Store
